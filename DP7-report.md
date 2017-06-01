@@ -1,7 +1,7 @@
 
 ## 3. Session observations 
 
-###Participant 1 
+### Participant 1 
 
 * Occupation : Student
 * Gender :  Male
@@ -14,7 +14,7 @@
 
 Participant 1(P1) easily used this interface. P1 is expert of UI. P1 thought Cookit is helpful for cooking beginners. But P1 thought it can be hard for first-time users to know what Cookit is for.
 
-###Participant 2 
+### Participant 2 
 
 * Occupation : Student
 * Gender :  Male
@@ -27,7 +27,7 @@ Participant 1(P1) easily used this interface. P1 is expert of UI. P1 thought Coo
 
 Participant 2(P2) used this interface but sometimes failed. P2 didn't know the existency of filter button. And P2 felt Cookit needs more data to test well.
 
-###Participant 3 
+### Participant 3 
 
 * Occupation : MS Student
 * Gender :  Male
