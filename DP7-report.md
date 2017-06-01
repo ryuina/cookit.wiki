@@ -17,16 +17,14 @@
 **Instructions for preparation and setting up the testing environment**:
 
 1. Preparation
-    1. Prepare laptop, recording devices (voice recording & pictures & questionnaires paper)
+    1. Prepare user's mobile phone, recording devices (voice recording & pictures & questionnaires paper)
     2. Start https://ryuina.github.io/cookit/index.html
-    3. Chrome web browser with mobile size
-        1. developer tool
-        2. toggle device toolbar
-    4. Introduction and consent
-    5. give tutorial
-    6. give questionnaire
+    3. Introduction and consent
+    4. give tutorial
+    5. give questionnaire
 
-URL : [https://ryuina.github.io/cookit/index.html](https://ryuina.github.io/cookit/index.html) (with Chrome web browser - toggle device toolbar)
+URL : [https://ryuina.github.io/cookit/index.html](https://ryuina.github.io/cookit/index.html) (with user's own mobile phone)
+
 
 **Introduction and informed consent** :
 
